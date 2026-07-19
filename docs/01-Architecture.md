@@ -7,7 +7,7 @@
 
 
 为什么选 Supabase
-
+>因为要做saas服务，有用户有身份，要用Supabase Auth服务
 >搭建数据库做准备
 
 
